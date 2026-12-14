@@ -540,7 +540,7 @@ git commit -m "Add plot of sampling time points and save plot in figures folder.
 
 :::{.troubleshooting}
 
-If you realize that you have staged and committed a file that you actually don't want to track (maybe you committed a figure that you aren't planning to use and no longer want to track it with version control), follow the instructions [in this troubleshooting section](https://www.opencasestudies.org/ocs-bio-version-control/#removing-files-from-version-control) to remove files from version control (or the instructions in [this section](https://www.opencasestudies.org/ocs-bio-version-control/#removing-large-files-from-version-control) if you need to remove large files from version control).
+If you realize that you have staged and committed a file that you actually don't want to track (maybe you committed a figure that you aren't planning to use), follow the instructions [in this troubleshooting section](https://www.opencasestudies.org/ocs-bio-version-control/#removing-files-from-version-control) to remove files from version control (or the instructions in [this section](https://www.opencasestudies.org/ocs-bio-version-control/#removing-large-files-from-version-control) if you need to remove large files from version control).
 
 :::
 
