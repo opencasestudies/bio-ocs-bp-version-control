@@ -120,6 +120,8 @@ sessioninfo
 Shao
 stringr
 subdir
+subfolders
+submodules
 tabset
 Teichman
 tidyverse
