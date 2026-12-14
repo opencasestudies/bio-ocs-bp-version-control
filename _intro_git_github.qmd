@@ -851,7 +851,7 @@ If you return to RStudio or Positron and open `README.md`, you will now see the 
 
 :::{.troubleshooting}
 
-If you have local changes that are not yet committed, and you try to pull changes from GitHub that overwrite the local changes, you will get an error that says "Your local changes to the following files would be overwritten by merge...". Your two options here are to commit the uncommitted changes, or to [stash](https://git-scm.com/docs/git-stash) them. When you stash changes, you temporarily remove them from your working directory, but Git saves them for you so you can reapply them later (in this scenario, you could reapply them after pulling).   
+If you have local changes that are not yet committed, and you try to pull changes from GitHub that overwrite the local changes, you will get an error that says "Your local changes to the following files would be overwritten by merge...". Your two options here are to commit the uncommitted changes, or to [stash](https://git-scm.com/docs/git-stash) them. When you stash changes, you temporarily remove them from your working directory, but Git saves them for you so you can reapply them later with the [git stash pop](https://git-scm.com/docs/git-stash#Documentation/git-stash.txt-pop--index-q--quietstash) action (in this scenario, you could reapply them after pulling).   
 
 :::
 
