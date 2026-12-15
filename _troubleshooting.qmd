@@ -502,4 +502,6 @@ You should be especially careful when using agentic AI with Git and GitHub. Agen
 ::::
 :::
 
+If you come across a problem or challenge area while working with Git or GitHub, either in this case study or during independent work, and you think it should be included in this troubleshooting section, please submit an issue to describe the problem [here](https://github.com/opencasestudies/ocs-bio-version-control/issues). Click on the "New issue" button, and choose "Troubleshooting issue". 
+
 ***
