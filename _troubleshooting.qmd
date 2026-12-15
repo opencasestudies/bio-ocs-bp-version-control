@@ -128,7 +128,7 @@ You can read more about when you might merge branches versus using a rebase oper
 
 ### Moving Work Between Branches
 
-<details> <summary> I've accidentally been working in the `main` branch, but I actually want my work to all go into a new branch. How do I switch branches and move this work with me? </summary>
+<details> <summary> I've accidentally been working in one branch (for example, the `main` branch), but I actually want my work to all go into a new branch. How do I switch branches and move this work with me? </summary>
 
 Luckily, this is an easy problem to resolve!
 
@@ -139,9 +139,18 @@ If you have made changes locally but **haven't yet committed**, you can do the f
 
 Open GitHub Desktop, and create a new branch. If you have changes in `main` that haven't been committed, GitHub Desktop will open a pop-up to ask you if you'd like to leave your changes on `main` or bring your changes to the new branch. Choose to bring the changes to the new branch. 
 
-If you have made changes locally and **have committed**, you can follow the steps above and then additionally do the following: 
+If you have made changes locally and **have committed**, you can follow the steps above to move changes to a new branch, and then additionally do the following: 
 
 Switch back to the `main` branch, and click on "History" in the upper left panel. Then, right-click on the commit that you would like to return to in your main branch and choose "Reset to Commit..." from the right-click menu.
+
+::::{.disclaimer_box}
+:::::{.disclaimer_box_header}
+Warning
+:::::
+:::::{.inner_block}
+Before you reset `main`, make sure that all of your work in progress has been moved over to the new branch and either committed or stashed there (see [this section](https://www.opencasestudies.org/ocs-bio-version-control/#moving-between-branches) to read about stashing changes). Any changes that you have not committed or stashed on the new branch will be lost when you reset `main` to a previous commit. 
+:::::
+::::
 
 #### Command line
 
@@ -163,7 +172,14 @@ git reset --hard origin/main
 ```
 ::::
 
-However, make sure that you only `git reset --hard` after you've created the new branch and moved your commits, otherwise you risk losing your updated work.
+::::{.disclaimer_box}
+:::::{.disclaimer_box_header}
+Warning
+:::::
+:::::{.inner_block}
+Before you reset `main`, make sure that all of your work in progress has been moved over to the new branch and either committed or stashed there (see [this section](https://www.opencasestudies.org/ocs-bio-version-control/#moving-between-branches) to read about stashing changes). Any changes that you have not committed or stashed on the new branch will be lost when you reset `main` to a previous commit. 
+:::::
+::::
 
 Alternately, if you have only edited a few files, you could just run `git restore --hard` for those files. This reverts the files to their previous versions, instead of reverting the full branch. If you have edited files called `file1.txt` and `file2.txt` and want to revert them to the versions saved in main, you could do the following:
 
@@ -173,7 +189,6 @@ git fetch origin
 git restore --source=origin/main file1.txt file2.txt
 ```
 ::::
-
 
 :::
 
