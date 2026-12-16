@@ -830,7 +830,7 @@ While this case study describes how to use Git locally with GitHub Desktop and t
 
 #### RStudio
 
-When RStudio is open to a project for a Git repository, it will include a Git panel (this is one of the tabs included within the Environment panel). This is a relatively basic Git GUI. There are buttons 
+When RStudio is open to a project for a Git repository, it will include a Git panel (this is one of the tabs included within the Environment panel). This is a relatively basic Git GUI. If you click the "Diff" button, you ....
 
 #### Positron
 
