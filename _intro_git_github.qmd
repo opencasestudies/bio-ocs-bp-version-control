@@ -1195,18 +1195,18 @@ While this case study describes how to use Git locally with GitHub Desktop and t
 
 #### RStudio
 
-When RStudio is open to a project for a Git repository, it will include a Git panel (this is one of the tabs included within the Environment panel). This is a relatively basic Git GUI, focused on the stage/commit/push and pull workflows, visual representations of the repository history and changes within commits, and some basic branch operations. 
+When RStudio is open to a project for a Git repository, it will include a Git pane (this is one of the tabs included within the Environment pane). This is a relatively basic Git GUI, focused on the stage/commit/push and pull workflows, visual representations of the repository history and changes within commits, and some basic branch operations. 
 
 - If you click the "Diff" button, you will see a list of any files that have been changed (added, deleted, or modified) locally since the most recent commit. If you click on a file, it will show the lines that have been changed. Like in GitHub Desktop, you can click the checkbox next to a changed file to stage it. To commit, you can add a commit message in the provided box and click "Commit". 
 - There are buttons in the Git panel to push and pull. 
 - The "History" button will pull up the most recent commits, and can be used to see which files and parts of files were changed by each commit. 
-- There is a "New Branch" button that can be used to create a new branch, and a drop-down arrow next to the current branch name that can be clicked to switch to another existing branch. 
+- There is a "New Branch" button that can be used to create a new branch, and a drop-down menu next to the current branch name that can be clicked to switch to another existing branch. 
 
-While these operations cover most of the Git operations that we will use in this case study, the RStudio Git panel is relatively limited when it comes to more advanced troubleshooting. 
+While these operations cover most of the Git operations that we will use in this case study, the RStudio Git pane is relatively limited when it comes to more advanced troubleshooting. 
 
 #### Positron
 
-Positron has a more powerful Git GUI than RStudio, although it can also be more challenging to work with initially. When you open Positron, you will see an icon on the left sidebar with three nodes and two branches called "SOURCE CONTROL". If you click on this, it will open the version control panel. This panel has three main components:
+Positron has a more powerful Git GUI than RStudio, although it can also be more challenging to work with initially. When you open Positron, you will see a source control icon (three nodes and two branches) in the left Activity Bar. Clicking this icon opens the Source Control view in the Primary Side Bar. This view has three main sections:
 
 - The "REPOSITORIES" section lists the current repository (clicking on the three dots next to the repository pulls up a menu with several Git actions, including pushing and pulling).
 - The "CHANGES" section provides a place to make commit messages and a list of files that have been changed locally since the last commit.
@@ -1216,7 +1216,7 @@ Positron has a more powerful Git GUI than RStudio, although it can also be more 
 
 - The "GRAPH" section lists recent commits. The commits are color-coded by the branch that they belong to. 
 
-The drop-down menus, opened by clicking the three dots next to the repository name or next to the "CHANGES" heading, include several more advanced Git operations, including branching-related actions. You can also click on the branch name at the bottom of the Git panel to switch branches. This Git editor has a visual merge editor that can be especially helpful when resolving [merge conflicts](https://code.visualstudio.com/docs/sourcecontrol/merge-conflicts).
+The drop-down menus, opened by clicking the three dots next to the repository name or next to the "CHANGES" heading, include several more advanced Git operations, including branching-related actions. You can also click on the branch name in the Status Bar at the bottom of the window to switch branches. Positron also has a visual Merge Editor that can be especially helpful when resolving [merge conflicts](https://code.visualstudio.com/docs/sourcecontrol/merge-conflicts).
 
 #### `usethis` package
 
