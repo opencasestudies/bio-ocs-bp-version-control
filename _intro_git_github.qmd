@@ -1214,9 +1214,9 @@ Positron has a more powerful Git GUI than RStudio, although it can also be more 
     - Under the subheading "Changes", you can click the document icon next to a file to open it, the back icon to discard changes to the file, or the plus ("+") button to stage the file.
     - To commit, you can add a commit message in the provided box and click "Commit".
 
-- The "GRAPH" section lists recent commits. Each of these sections can be collapsed and expanded. 
+- The "GRAPH" section lists recent commits. The commits are color-coded by the branch that they belong to. 
 
-The drop-down menus, opened by clicking the three dots next to the repository name or next to the "CHANGES" heading, include several more advanced Git operations, including branching-related actions. This Git editor also has a visual merge editor that can be especially helpful when resolving [merge conflicts](https://code.visualstudio.com/docs/sourcecontrol/merge-conflicts).
+The drop-down menus, opened by clicking the three dots next to the repository name or next to the "CHANGES" heading, include several more advanced Git operations, including branching-related actions. You can also click on the branch name at the bottom of the Git panel to switch branches. This Git editor has a visual merge editor that can be especially helpful when resolving [merge conflicts](https://code.visualstudio.com/docs/sourcecontrol/merge-conflicts).
 
 #### `usethis` package
 
