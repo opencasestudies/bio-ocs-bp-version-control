@@ -72,7 +72,7 @@ In this exercise, you will make an additional commit to add to your pull request
     
 <details><summary>Code to include:</summary>
 ::: {.rcode}
-```{r save_sample_size_plot, eval = FALSE}
+```{r save_sample_size_plotly, eval = FALSE}
 # make plot into ggplotly 
 sample_size_plot <- sample_counts %>%
      mutate(Study = factor(Study, levels = study_order)) %>%
