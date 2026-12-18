@@ -126,6 +126,8 @@ sessioninfo
 Shao
 stringr
 subdir
+submodules
+Submodules
 tabset
 Teichman
 tidyverse
