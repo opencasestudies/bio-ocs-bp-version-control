@@ -58,6 +58,45 @@ There are several advantages to this workflow:
 ::::
 :::
 
+#### Adding to your open pull request 
+
+In this exercise, you will make an additional commit to add to your pull request, and then inspect the pull request on GitHub to see how it has changed. We will use the [`plotly::ggplotly()` function](https://www.rdocumentation.org/packages/plotly/versions/4.12.1/topics/ggplotly) to add interactivity to the sample size by study plot that you made in the data visualization section. 
+
+- [ ] Make sure that you are on the `study_comparison` branch still, or switch back to it if not. 
+- [ ] Install the `plotly` package using the console if you haven't already (if you need a reminder, see [the packages section](https://www.opencasestudies.org/ocs-bio-version-control/#packages-and-setup) for instructions on installing R packages).
+- [ ] Open your `03_visualize_study_cohorts.qmd` file.
+- [ ] Add `plotly` to the packages that you load. 
+- [ ] In the code chunk where you make the sample size barplot, use the `plotly::ggplotly()` function to make this plot interactive.
+
+    - [ ] You will want to check out the help file for `plotly::ggplotly()` to see how to use this function with your ggplot that you have already made.
+    
+<details><summary>Code to include:</summary>
+::: {.rcode}
+```{r save_sample_size_plot, eval = FALSE}
+# make plot into ggplotly 
+sample_size_plot <- sample_counts %>%
+     mutate(Study = factor(Study, levels = study_order)) %>%
+     ggplot(aes(x = Study, y = total, fill = Category)) +
+     geom_col(position = position_dodge()) +
+     scale_fill_viridis_d(begin = 0.1, end = 0.8) +
+     theme_minimal() +
+     labs(
+          y = "Number of samples",
+          x = "Study",
+          title = "Number of Samples by Study and Category"
+     ) +
+     theme(plot.title = element_text(hjust = 0.5))
+plotly::ggplotly(sample_size_plot)
+```
+:::
+</details>
+    
+- [ ] Save the `ggplotly` output as another plot in your `figures` folder. 
+- [ ] Stage `03_visualize_study_cohorts.qmd` and your new figure, commit, and push changes. 
+- [ ] Open your pull request, and inspect the conversation. Do you see your commit message for this most recent commit? 
+- [ ] Look at the "Files Changed" tab. Do you see your recent changes in these files? 
+- [ ] Edit your pull request summary in the "Conversation" tab (click the three dots at the top of the summary box and click "Edit"), to include a note about your use of `plotly::ggplotly()` to make an interactive plot.
+
 ### Intermediate
 
 #### Going through a project's history 
