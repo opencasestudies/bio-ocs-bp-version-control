@@ -218,6 +218,8 @@ fork.
   - [Set up Git](https://swcarpentry.github.io/git-novice/02-setup.html): instructions on setting up Git
   - [Build on existing branch](https://docs.carpentries.org/resources/curriculum/fetch-existing-branch.html): instructions on how to work from a branch on someone else's fork of a repository 
 - [Hands on introduction to Git and GitHub](https://training.arcadiascience.com/workshops/20220920-intro-to-git-and-github/lesson/): another introduction to Git and GitHub, covering some overlapping material and some additional material
+- [RStudio Version Control](https://docs.posit.co/ide/user/ide/guide/tools/version-control.html): Posit documentation for using the RStudio Git pane
+- [Positron Git Version Control](https://positron.posit.co/git.html): Posit documentation for using the Positron Source Control view
 - [Contributing to Galaxy Training Network with GitHub](https://training.galaxyproject.org/training-material/topics/contributing/tutorials/github-contribution/tutorial.html): tutorial on how to contribute to an open source project with GitHub
 - [GitHub cheatsheet](https://education.github.com/git-cheat-sheet-education.pdf): cheatsheet with Git commands that can be used in the command line
 - [Dangit, Git!?!](https://dangitgit.com/en): brief description of some common Git errors and how to resolve them
@@ -231,6 +233,7 @@ fork.
 - [GitHub issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/learning-about-issues/about-issues): GitHub documentation on using issues
 - [GitHub permalinks](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files): GitHub documentation for making permalinks
 - [GitHub template](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-template-repository): GitHub documentation on using templates for new repositories
+- [GitHub Pages](https://docs.github.com/en/pages): GitHub documentation for using Pages for websites
 - [`git-filter-branch`](https://git-scm.com/docs/git-filter-branch): Git documentation on `git-filter-branch` to rewrite history
 - [BFG Repo-Cleaner](https://rtyley.github.io/bfg-repo-cleaner/): Tool to remove files from Git history
 - [Intro to reproducibility in cancer informatics](https://jhudatascience.org/Reproducibility_in_Cancer_Informatics/): short course on reproducibility for scientific projects, includes Git and GitHub in chapter 4 and provides other resources on reproducibility
@@ -247,3 +250,4 @@ fork.
 - [Example GitHub Template from the Lieber Institute](https://github.com/LieberInstitute/template_project): template for a lab-specific GitHub repository organization
 - [Scientific Readme Template](https://gist.github.com/danielecook/94272f387d3366070d2546e2eadefe57): template for making a README for a scientific or data analysis project
 - ["Bite-sized" Pull Requests](https://yihui.org/en/2018/02/bite-sized-pull-requests/): justification for making focused pull requests
+- [`postcards` R package](https://github.com/seankross/postcards): R package for easily making personal websites 

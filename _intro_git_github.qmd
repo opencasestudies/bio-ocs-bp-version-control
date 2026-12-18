@@ -1240,7 +1240,7 @@ While this case study describes how to use Git locally with GitHub Desktop and t
 
 #### RStudio
 
-When RStudio is open to a project for a Git repository, it will include a Git pane (this is one of the tabs included within the Environment pane). This is a relatively basic Git GUI, focused on the stage/commit/push and pull workflows, visual representations of the repository history and changes within commits, and some basic branch operations. 
+RStudio can be set up to include a Git pane (see [setup instructions here](https://docs.posit.co/ide/user/ide/guide/tools/version-control.html#getting-started)). Once this is set-up, when RStudio is open to a project for a Git repository, it will include a Git pane (this is one of the tabs included within the Environment pane). This is a relatively basic Git GUI, focused on the stage/commit/push and pull workflows, visual representations of the repository history and changes within commits, and some basic branch operations. 
 
 - If you click the "Diff" button, you will see a list of any files that have been changed (added, deleted, or modified) locally since the most recent commit. If you click on a file, it will show the lines that have been changed. Like in GitHub Desktop, you can click the checkbox next to a changed file to stage it. To commit, you can add a commit message in the provided box and click "Commit". 
 - There are buttons in the Git panel to push and pull. 
@@ -1255,7 +1255,7 @@ ottrpal::include_slide(
 )
 ```
 
-The image above shows a representation of the Git pane in RStudio. Clicking on the "Diff" or "Commit" buttons open a window that shows the files changed and lines changed within those files in the most recent commit (this is similar to the file changes viewer in GitHub and GitHub Desktop). Clicking on the "History" button opens a window that lists recent commits, and when a commit is clicked on, the files changed and lines changed within those files are shown below. 
+The image above shows a representation of the Git pane in RStudio. Clicking on the "Diff" or "Commit" buttons open a window that shows the files changed and lines changed within those files in the most recent commit (this is similar to the file changes viewer in GitHub and GitHub Desktop). Clicking on the "History" button opens a window that lists recent commits, and when a commit is clicked on, the files changed and lines changed within those files are shown below. More information about the RStudio Git pane can be found [here](https://docs.posit.co/ide/user/ide/guide/tools/version-control.html).
 
 #### Positron
 
@@ -1274,7 +1274,7 @@ Positron has a more powerful Git GUI than RStudio, although it can also be more 
 
     - You can click on the document icon to the right of a commit message to open the changed files from that commit in the Files viewer. 
 
-The drop-down menus, opened by clicking the three dots next to the repository name or next to the "CHANGES" heading, include several more advanced Git operations. Positron also has a visual Merge Editor that can be especially helpful when resolving [merge conflicts](https://code.visualstudio.com/docs/sourcecontrol/merge-conflicts).
+The drop-down menus, opened by clicking the three dots next to the repository name or next to the "CHANGES" heading, include several more advanced Git operations. Positron also has a visual Merge Editor that can be especially helpful when resolving [merge conflicts](https://code.visualstudio.com/docs/sourcecontrol/merge-conflicts). More information about the Positron Source Control view can be found [here](https://positron.posit.co/git.html).
 
 ```{r, fig.alt="Source Control view in Positron. This includes headings Repositories, Changes, and Graph. Repositories includes the name of the current repository and branch, Changes includes a box to enter a commit message and button to commit, with subheadings for Staged Changes and Changes, and Graph lists recent commits with colored circles representing the branchs that the commits belong to. In this example, the files README.md and 01-load-data.R are modified and files 02-make-plots.R and figures/new-plot.png are created. The changes to README.md and 02-make-plots.R are staged, while the changes to the other files are not.", out.width = "100%", echo = FALSE}
 ottrpal::include_slide(
