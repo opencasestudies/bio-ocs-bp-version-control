@@ -1255,7 +1255,7 @@ ottrpal::include_slide(
 )
 ```
 
-The figure above shows a representation of the Git pane in RStudio. Clicking on the "Diff" or "Commit" buttons open a window that shows the files changed and lines changed within those files in the most recent commit (this is similar to the file changes viewer in GitHub and GitHub Desktop). Clicking on the "History" button opens a window that lists recent commits, and when a commit is clicked on, the files changed and lines changed within those files are shown below. 
+The image above shows a representation of the Git pane in RStudio. Clicking on the "Diff" or "Commit" buttons open a window that shows the files changed and lines changed within those files in the most recent commit (this is similar to the file changes viewer in GitHub and GitHub Desktop). Clicking on the "History" button opens a window that lists recent commits, and when a commit is clicked on, the files changed and lines changed within those files are shown below. 
 
 #### Positron
 
@@ -1265,16 +1265,24 @@ Positron has a more powerful Git GUI than RStudio, although it can also be more 
 
     - The branch name is listed next to the repository name (you may need to expand the Primary Side Bar to see this). Clicking on the branch name opens a menu with a list of other existing branches that you could switch to. 
 
-- The "CHANGES" section provides a place to make commit messages and a list of files that have been changed locally since the last commit.
+- The "CHANGES" section provides a place to make commit messages and a list of files that have been changed locally since the last commit. 
 
-    - Under the subheading "Changes", you can click the document icon next to a file to open it, the back icon to discard changes to the file, or the plus ("+") button to stage the file.
+    - Under the subheading "Changes", you can click the document icon next to a file to open it, the back icon to discard changes to the file, or the plus ("+") button to stage the file. When files are staged, they are listed in a new "Staged Changes" subheading.
     - To commit, you can add a commit message in the provided box and click "Commit".
 
 - The "GRAPH" section lists recent commits. The commits are color-coded by the branch that they belong to. 
 
+    - You can click on the document icon to the right of a commit message to open the changed files from that commit in the Files viewer. 
+
 The drop-down menus, opened by clicking the three dots next to the repository name or next to the "CHANGES" heading, include several more advanced Git operations. Positron also has a visual Merge Editor that can be especially helpful when resolving [merge conflicts](https://code.visualstudio.com/docs/sourcecontrol/merge-conflicts).
 
-[Add image here!]
+```{r, fig.alt="Source Control view in Positron. This includes headings Repositories, Changes, and Graph. Repositories includes the name of the current repository and branch, Changes includes a box to enter a commit message and button to commit, with subheadings for Staged Changes and Changes, and Graph lists recent commits with colored circles representing the branchs that the commits belong to. In this example, the files README.md and 01-load-data.R are modified and files 02-make-plots.R and figures/new-plot.png are created. The changes to README.md and 02-make-plots.R are staged, while the changes to the other files are not.", out.width = "100%", echo = FALSE}
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR0cKjWuOOpuxm3fTGyCXSqFmjL3I/edit?pli=1&slide=id.h3f16963e210b3f07_0_44#slide=id.h3f16963e210b3f07_0_44"
+)
+```
+
+The image above shows a representation of the Source Control view in Positron.
 
 #### `usethis` package
 
