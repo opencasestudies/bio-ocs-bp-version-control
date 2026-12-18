@@ -1290,6 +1290,16 @@ The [`usethis` R package](https://usethis.r-lib.org/index.html) automates setup 
 
 :::
 
+This table compares these R-specific Git resources to GitHub Desktop and the command line.
+
+Tool    | Installation | Best for | Additional notes   
+---------- |------------- | ---------- | ----------- 
+GitHub Desktop | Install separately | GUI for basic to intermediate Git actions | Intuitive visualizations and prompts, good for beginners 
+Command Line | Included on nearly all computers | Type commands for all Git actions | Requires basic command line skills 
+RStudio Git pane | Included as part of RStudio | GUI for basic Git actions | Helpful for basic actions within RStudio 
+Positron Source Control view | Included as part of Positron | GUI for basic to advanced Git actions | Provides many Git operations within Positron but may be overwhelming for beginners 
+`usethis` R package | Install R package | R package for selected Git workflows | Simplifies some Git workflows but does not support most Git actions
+
 </details>
 
 ***
