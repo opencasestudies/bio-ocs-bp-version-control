@@ -1249,6 +1249,14 @@ When RStudio is open to a project for a Git repository, it will include a Git pa
 
 While these operations cover most of the Git operations that we will use in this case study, the RStudio Git pane is relatively limited when it comes to more advanced troubleshooting. 
 
+```{r, fig.alt="Git pane in RStudio. This includes buttons for Diff, Commit, Pull, Push, History, New Branch, and the current branch with a drop-down menu to see other existing branches. Below this, there is a bar that says Staged, Status, and Path, and four files are included. In this file viewer, the files README.md and 01-load-data.R are modified and files 02-make-plots.R and figures/new-plot.png are created. The changes to README.md and 02-make-plots.R are staged, while the changes to the other files are not.", out.width = "100%", echo = FALSE}
+ottrpal::include_slide(
+  "https://docs.google.com/presentation/d/1QjS4NwVgB_oZX5YCHKCzVe9x4XRWhNv-N7iP26JXHXo/edit?slide=id.h63f0788df9f864b9_0_0#slide=id.h63f0788df9f864b9_0_0"
+)
+```
+
+The figure above shows a representation of the Git pane in RStudio. Clicking on the "Diff" or "Commit" buttons open a window that shows the files changed and lines changed within those files in the most recent commit (this is similar to the file changes viewer in GitHub and GitHub Desktop). Clicking on the "History" button opens a window that lists recent commits, and when a commit is clicked on, the files changed and lines changed within those files are shown below. 
+
 #### Positron
 
 Positron has a more powerful Git GUI than RStudio, although it can also be more challenging to work with initially. When you open Positron, you will see a source control icon (three nodes and two branches) in the left Activity Bar. Clicking this icon opens the Source Control view in the Primary Side Bar. This view has three main sections:
@@ -1265,6 +1273,8 @@ Positron has a more powerful Git GUI than RStudio, although it can also be more 
 - The "GRAPH" section lists recent commits. The commits are color-coded by the branch that they belong to. 
 
 The drop-down menus, opened by clicking the three dots next to the repository name or next to the "CHANGES" heading, include several more advanced Git operations. Positron also has a visual Merge Editor that can be especially helpful when resolving [merge conflicts](https://code.visualstudio.com/docs/sourcecontrol/merge-conflicts).
+
+[Add image here!]
 
 #### `usethis` package
 
