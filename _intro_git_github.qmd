@@ -1236,7 +1236,7 @@ There are a lot of great examples of scientists using Git and GitHub to make the
 While this case study describes how to use Git locally with GitHub Desktop and the command line, there are additional R-specific Git resources. Both of the R integrated development environments (IDEs) that we recommend in this case study, RStudio and Positron, have built-in Git graphical user interfaces (GUIs). Some people find these GUIs convenient because they can work with Git in the same window in which you code, eliminating the need to switch between windows. The `usethis` R package also includes several functions to assist with Git operations. 
 <details><summary>Read more about these resources:</summary>
 
-::: {.panel-tabset}
+::: {.panel-tabset .white}
 
 #### RStudio
 
