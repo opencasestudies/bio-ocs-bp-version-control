@@ -34,7 +34,7 @@ git push --force-with-lease
 ```
 ::::
 
-The `--force-with-lease` option will push your change to the remote repository, unless the remote branch has new commits. If there are already new commits, this will fail, to avoid disrupting the version history of other users. If you would like to change the message anyway, you can replace `--force-with-lease` with `--force`. 
+The `--force-with-lease` option will push your change to the remote repository, unless the remote branch has new commits. If there are already new commits, this will fail, to avoid disrupting the version history of other users.
 
 :::
 
