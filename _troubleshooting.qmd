@@ -323,44 +323,41 @@ Make sure you are starting in the correct branch that you have been working in. 
 :::: {.shell}
 ```bash
 git rm --cached path_to_file
-git commit --amend 
 ```
 ::::
 
-Including the `git commit --amend` rewrites the most recent commit as if the large file was not added. Don't close the terminal yet, we will come back to it. 
+Don't close the terminal yet, we will come back to it. 
 
 Next, open the `.gitignore` file and add the file to the list of files to avoid tracking. In GitHub Desktop, stage the `.gitignore`, but do not commit it yet. 
 
-Return to the terminal. Repeat the `git commit --amend` command, which will add this update to the `.gitignore` to the most recent commit. 
+Return to the terminal. Using the `git commit --amend` rewrites the most recent commit as if the large file was not added and were instead included in the `.gitignore`. Since you are already using the command line, you can make your commit from there:
 
 :::: {.shell}
 ```bash
 git commit --amend 
+git commit -m "Remove file_name from Git tracking and adding it to .gitignore" 
 ```
 ::::
 
-Then, return to GitHub Desktop and commit these changes. 
-
 #### Command line
 
-Use the following command, replacing `path_to_file` with the path to the file to stop tracking, including the file name. Including the `git commit --amend` rewrites the most recent commit as if the large file was not added.
+Use the following command, replacing `path_to_file` with the path to the file to stop tracking, including the file name. 
 
 :::: {.shell}
 ```bash
 git rm --cached path_to_file
-git commit --amend
 ```
 ::::
 
 Next, open the `.gitignore` file and add the file to the list of files to avoid tracking. 
 
-Then, return to the command line and stage and commit these changes. Note that we include `git commit --amend` a second time to add the changes to the `.gitignore` file to the previous commit. 
+Then, return to the command line and stage and commit these changes. Note that we include `git commit --amend` to remove the large file and add the changes to the `.gitignore` file to the previous commit. 
 
 :::: {.shell}
 ```bash
 git add .gitignore
 git commit --amend
-git commit -m "removing file_name from Git tracking and adding it to .gitignore" 
+git commit -m "Remove file_name from Git tracking and adding it to .gitignore" 
 ```
 ::::
 
@@ -438,13 +435,7 @@ Next, follow [these instructions](https://www.opencasestudies.org/ocs-bio-versio
 
 #### Command line
 
-First we will remove the local repository from your computer. Do this by deleting the local repository folder from your computer with your file viewer application or with the command line. To use the command line, open the command line to the repository you are working with, and navigate one folder above (into the folder that contains the local repository). First we will remove the local repository from your computer. To do this, use the following command:
-
-:::: {.shell}
-```bash
-rm -r repository_name
-```
-::::
+First we will remove the local repository from your computer. Do this by deleting the local repository folder from your computer with your file viewer application. We recommend deleting the local repository folder using the file viewer instead of the command line because deletion with the command line is irreversible and easy to do in the wrong folder. 
 
 Next, follow [these instructions](https://www.opencasestudies.org/ocs-bio-version-control/#creating-a-local-clone-of-your-github-repository) to clone your remote repository, creating a new local repository. Once your local repository has been created, you can restore any changes that you had saved locally on your computer, and continue working. 
 
