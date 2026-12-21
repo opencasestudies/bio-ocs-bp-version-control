@@ -5,11 +5,8 @@ Project organization (similar to "Dashboard Basics" section in school shootings 
 # **Scientific Project Organization**
 ***
 
-:::{.reproducibility_box}
-::::{.reproducibility_box_header}
-Reproducibility considerations
-::::
-::::{.inner_block}
+:::{.reproducibility .open}
+
 Although this is not directly related to {{< glossary "version control">}}, there are some useful ideas to know about organizing a scientific project, that will improve {{< glossary "reproducibility">}}. While most people have their own approaches to scientific project organization, there are a few principles that most successful organization schemes have in common. More information can be found in [this reproducibility course](https://jhudatascience.org/Reproducibility_in_Cancer_Informatics/organizing-your-project.html).
 
 - file names are concise but informative
@@ -21,7 +18,6 @@ Although this is not directly related to {{< glossary "version control">}}, ther
   - results folder for any results that should be shared or would take moderate or more computation to re-generate
 - scripts are numbered in the order that they should be run to generate results
 
-::::
 :::
 
 []{#decision-point-file-organization}

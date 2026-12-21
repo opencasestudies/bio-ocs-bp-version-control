@@ -27,14 +27,9 @@ Good scientific practice relies on finding consistent patterns in data that can 
 
 While several tools exist for version control, we will introduce [Git](https://git-scm.com) and [GitHub](https://github.com), two of the most commonly used version control tools. Common alternatives to GitHub include [GitLab](https://about.gitlab.com/resources/) and [Bitbucket](https://bitbucket.org/product/guides).
 
-<details>
-<summary>More information on how reproducibility fits into the scientific process.</summary>
+More information on how reproducibility fits into the scientific process:
 
-:::{.reproducibility_box}
-::::{.reproducibility_box_header}
-Reproducibility considerations
-::::
-::::{.inner_block}
+:::{.reproducibility}
 
 Reproducibility is one concept that helps ensure that scientific projects and their results are valid and can be trusted by the scientific community. It can be considered as the intermediate goal between repeatability and replicability. 
 
@@ -52,7 +47,6 @@ Note that while reproducibility is an important consideration in the scientific 
 
 For additional recommendations about reproducible research practices, you can read [these course notes about reproducible research](https://lcolladotor.github.io/jhustatcomputing/posts/04-reproducible-research/).
 
-::::
 :::
 
 </details>
@@ -185,13 +179,10 @@ There are several benefits to pairing your local repositories with remote reposi
 - You can easily work with collaborators.
 - You have a central location where your data (if appropriate) and code are stored for a project that can be viewed by and shared with other scientists. Each file has an associated URL, so if you would like to share a code or data file you can share the URL where the file can be viewed online, instead of emailing a file that must be downloaded to view. 
 
-:::{.reproducibility_box}
-::::{.reproducibility_box_header}
-Reproducibility considerations
-::::
-::::{.inner_block}
+:::{.reproducibility .open}
+
 A scientific paper is more reproducible if the data (or instructions to access the data) and code are publicly available, because other researchers can directly inspect and reproduce the analysis. While some papers have data and code "available upon request", hosting code (and data if appropriate) on GitHub makes it easier to share these files without requiring additional time and effort from the authors to respond to emails. This aligns with the open science movement, which aims to make research, data, and scientific software more transparent and accessible. Keeping project files in a GitHub repository also helps adhere to [FAIR principles](https://www.gofair.foundation/fair-principles), which suggest that digital resources should be findable, accessible, interoperable, and reusable.  
-::::
+
 :::
 
 ### Creating new repositories
@@ -1188,11 +1179,6 @@ If you would like to move from one branch to another but are not yet ready to co
 ## Tips for Git and GitHub
 ***
 
-:::{.reproducibility_box}
-::::{.reproducibility_box_header}
-Tips
-::::
-::::{.inner_block}
 - Commit often. A history will not be helpful if you run an entire analysis locally and then commit everything in a single commit. 
 - If you are working on a repository with multiple contributors, make sure to pull each time you work in order to work on the most up-to-date version of the repository. If you don't, Git will let you know and help you to do so (check out this resource about more complicated [merging when you forgot to pull](https://medium.com/@Spritan/merge-vs-rebase-vs-fast-forward-mastering-git-integration-strategies-3ba8e652d93e)). 
 
@@ -1215,9 +1201,6 @@ If pulling from a shared repository introduces a merge conflict, see [this troub
 
 If you have accidentally put one Git repository inside of another Git repository, you have a few options. The easiest solution is to move the inner repository into another (non-Git) folder on your computer. If you would like to keep your file structure, with the outer folder as the Git repository and the inner folder as a normal folder within that Git repository, you will need to delete the hidden `.git` folder from the inner repository (you can do this from the command line, or from the file explorer/finder on a Windows/Mac). 
 
-:::
-
-::::
 :::
 
 There are a lot of great examples of scientists using Git and GitHub to make their work more reproducible, to provide a convenient platform for collaboration, and to create an accessible website for their projects. For inspiration, check out some of these repositories:
