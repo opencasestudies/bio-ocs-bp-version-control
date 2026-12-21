@@ -156,7 +156,7 @@ After resetting, stage and commit any changed files to `main`, and then return t
 
 #### Command line
 
-If you have made changes locally but haven't yet committed, you can do the following: 
+If you have made changes locally but **haven't yet committed**, you can do the following: 
 
 Use the following command, replacing `new_branch_name` with your desired branch name. 
 
@@ -168,7 +168,7 @@ git checkout -b new_branch_name
 
 These changes will now exist on your new branch, and you can keep working on them, stage, and commit from the new branch.
 
-If you have made changes locally and have committed, you can follow the steps above to create a new branch, stage and commit your work on the new branch, and then additionally do the following to revert `main` back to match the remote version of `main`: 
+If you have made changes locally and **have committed**, you can follow the steps above to create a new branch, stage and commit your work on the new branch, and then additionally do the following to revert `main` back to match the remote version of `main`: 
 
 :::: {.shell}
 ```bash
