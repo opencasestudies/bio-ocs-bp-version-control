@@ -34,7 +34,7 @@ git push --force-with-lease
 ```
 ::::
 
-The `--force-with-lease` option will push your change to the remote repository, unless the remote branch has new commits. If there are already new commits, this will fail, to avoid disrupting the version history of other users. If you would like to change the message anyway, you can replace `--force-with-lease` with `--force`. 
+The `--force-with-lease` option will push your change to the remote repository, unless the remote branch has new commits. If there are already new commits, this will fail, to avoid disrupting the version history of other users.
 
 :::
 
@@ -139,13 +139,24 @@ If you have made changes locally but **haven't yet committed**, you can do the f
 
 Open GitHub Desktop, and create a new branch. If you have changes in `main` that haven't been committed, GitHub Desktop will open a pop-up to ask you if you'd like to leave your changes on `main` or bring your changes to the new branch. Choose to bring the changes to the new branch. 
 
-If you have made changes locally and **have committed**, you can follow the steps above and then additionally do the following: 
+If you have made changes locally and **have committed**, you can follow the steps above to move changes to a new branch, stage and commit those changes to the new branch, and then additionally do the following: 
 
-Switch back to the `main` branch, and click on "History" in the upper left panel. Then, right-click on the commit that you would like to return to in your main branch and choose "Reset to Commit..." from the right-click menu.
+Switch back to the `main` branch, and click on "History" in the upper left panel. Then, right-click on the commit that you would like to return to in your `main` branch and choose "Reset to Commit..." from the right-click menu.
+
+::::{.disclaimer_box}
+:::::{.disclaimer_box_header}
+Warning
+:::::
+:::::{.inner_block}
+Before you reset `main`, make sure that all of your work in progress has been moved over to the new branch and either committed or stashed there (see [this section](https://www.opencasestudies.org/ocs-bio-version-control/#moving-between-branches) to read about stashing changes). Any changes that you have not committed or stashed on the new branch will be lost when you reset `main` to a previous commit.
+:::::
+::::
+
+After resetting, stage and commit any changed files to `main`, and then return to your new branch to continue working. 
 
 #### Command line
 
-If you have made changes locally but haven't yet committed, you can do the following: 
+If you have made changes locally but **haven't yet committed**, you can do the following: 
 
 Use the following command, replacing `new_branch_name` with your desired branch name. 
 
@@ -155,25 +166,31 @@ git checkout -b new_branch_name
 ```
 ::::
 
-If you have made changes locally and have committed, you can follow the steps above to create a new branch, and then additionally do the following to revert main back to match the remote version of `main`: 
+These changes will now exist on your new branch, and you can keep working on them, stage, and commit from the new branch.
+
+If you have made changes locally and **have committed**, you can follow the steps above to create a new branch, stage and commit your work on the new branch, and then additionally do the following to revert `main` back to match the remote version of `main`: 
 
 :::: {.shell}
 ```bash
+git fetch
+git checkout main
 git reset --hard origin/main
 ```
 ::::
 
 However, make sure that you only `git reset --hard` after you've created the new branch and moved your commits, otherwise you risk losing your updated work.
 
-Alternately, if you have only edited a few files, you could just run `git restore --hard` for those files. This reverts the files to their previous versions, instead of reverting the full branch. If you have edited files called `file1.txt` and `file2.txt` and want to revert them to the versions saved in main, you could do the following:
+Alternately, if you have only edited a few files, you could just run `git restore` for those files. This reverts the files to their previous versions, instead of reverting the full branch. If you had edited files called `file1.txt` and `file2.txt`, and now have those edits committed on your new branch and want to revert the files in `main` to the versions saved in the remote version of `main`, you could do the following:
 
 :::: {.shell}
 ```bash
-git fetch origin
+git fetch
+git checkout main
 git restore --source=origin/main file1.txt file2.txt
 ```
 ::::
 
+After resetting or reverting, stage and commit any changed files to `main`, and then return to your new branch to continue working. 
 
 :::
 
@@ -323,46 +340,46 @@ Make sure you are starting in the correct branch that you have been working in. 
 :::: {.shell}
 ```bash
 git rm --cached path_to_file
-git commit --amend 
 ```
 ::::
 
-Including the `git commit --amend` rewrites the most recent commit as if the large file was not added. Don't close the terminal yet, we will come back to it. 
+Don't close the terminal yet, we will come back to it. 
 
 Next, open the `.gitignore` file and add the file to the list of files to avoid tracking. In GitHub Desktop, stage the `.gitignore`, but do not commit it yet. 
 
-Return to the terminal. Repeat the `git commit --amend` command, which will add this update to the `.gitignore` to the most recent commit. 
+Return to the terminal. Using the `git commit --amend` rewrites the most recent commit as if the large file was not added and were instead listed in the `.gitignore`, and `--no-edit` keeps the existing commit message. 
 
 :::: {.shell}
 ```bash
-git commit --amend 
+git commit --amend --no-edit
 ```
 ::::
 
-Then, return to GitHub Desktop and commit these changes. 
+Finally, push and confirm that the action is successful now that the large file has been removed. 
 
 #### Command line
 
-Use the following command, replacing `path_to_file` with the path to the file to stop tracking, including the file name. Including the `git commit --amend` rewrites the most recent commit as if the large file was not added.
+Use the following command, replacing `path_to_file` with the path to the file to stop tracking, including the file name. 
 
 :::: {.shell}
 ```bash
 git rm --cached path_to_file
-git commit --amend
 ```
 ::::
 
 Next, open the `.gitignore` file and add the file to the list of files to avoid tracking. 
 
-Then, return to the command line and stage and commit these changes. Note that we include `git commit --amend` a second time to add the changes to the `.gitignore` file to the previous commit. 
+Then, return to the command line and stage and commit these changes. Note that we include `git commit --amend` to remove the large file and add the changes to the `.gitignore` file to the previous commit, and `--no-edit` to keep the existing commit message. 
 
 :::: {.shell}
 ```bash
 git add .gitignore
-git commit --amend
-git commit -m "removing file_name from Git tracking and adding it to .gitignore" 
+git commit --amend --no-edit
+git push
 ```
 ::::
+
+Confirm that the push action is successful now that the large file has been removed. 
 
 :::
 
@@ -438,13 +455,7 @@ Next, follow [these instructions](https://www.opencasestudies.org/ocs-bio-versio
 
 #### Command line
 
-First we will remove the local repository from your computer. Do this by deleting the local repository folder from your computer with your file viewer application or with the command line. To use the command line, open the command line to the repository you are working with, and navigate one folder above (into the folder that contains the local repository). First we will remove the local repository from your computer. To do this, use the following command:
-
-:::: {.shell}
-```bash
-rm -r repository_name
-```
-::::
+First we will remove the local repository from your computer. Do this by deleting the local repository folder from your computer with your file viewer application. We recommend deleting the local repository folder using the file viewer instead of the command line because deletion with the command line is irreversible and easy to do in the wrong folder. 
 
 Next, follow [these instructions](https://www.opencasestudies.org/ocs-bio-version-control/#creating-a-local-clone-of-your-github-repository) to clone your remote repository, creating a new local repository. Once your local repository has been created, you can restore any changes that you had saved locally on your computer, and continue working. 
 
