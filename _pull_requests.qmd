@@ -28,11 +28,8 @@ There are a few useful components of this page in which you make a pull request:
 - If you scroll down, you'll see a list of commits that make up this pull request along with the commit messages, and a view of each of the files changed with details of what was changed. 
 - On the right panel next to the title you'll see an option for reviewers. If other users have access to this repository, then you can add them as a reviewer. Depending on how they have configured their notification preferences, they may get an email notification that you've requested a review from them. It is good practice for you to also reach out to them and send them the link to your pull request to review! 
 
-:::{.reproducibility_box}
-::::{.reproducibility_box_header}
-Reproducibility considerations
-::::
-::::{.inner_block}
+:::{.reproducibility .open}
+
 Components of a good pull request include:
 
 - A concise but descriptive title.
@@ -42,7 +39,7 @@ Components of a good pull request include:
 - A request for code review (make specific requests: do you want your collaborator to review all changes? do you want them to focus on a specific file or part of an analysis? do you just want a bigger picture review to see if your approach to the problem makes sense?).
 
 For additional suggestions on making good pull requests, you can read more in [this reproducibility course](https://jhudatascience.org/Adv_Reproducibility_in_Cancer_Informatics/engaging-in-code-review---as-an-author.html). Also see [this real-world example of a pull request](https://github.com/AlexsLemonade/OpenPBTA-analysis/pull/741) with these components, followed by back-and-forth between the author and reviewer to iterate on the proposed changes to the analysis. 
-::::
+
 :::
 
 Navigate to your pull request page and do the following:
