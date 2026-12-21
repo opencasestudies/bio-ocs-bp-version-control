@@ -573,7 +573,7 @@ Include bioOCSdata package information once ready/applicable
 <h2 class="anchored" data-anchor-id="how-to-use-this-case-study">How to Use This Case Study</h2>
 <div style="border: 4px solid black; padding: 1em;">
 <p>The purpose of this collection of case studies is to provide experiential guides that demonstrate the process and decision-making involved in working with real data (or use of a data science best practice).</p>
-<p><strong>Estimated Reading Time: </strong> 148 minutes (Allow additional time to follow along and perform the activities.)</p>
+<p><strong>Estimated Reading Time: </strong> 153 minutes (Allow additional time to follow along and perform the activities.)</p>
 <details>
 <summary>
 <strong>How is this calculated?</strong>
@@ -983,15 +983,13 @@ Videos or images may be helpful so this includes an example of embedding a video
 </div>
 </div>
 <p><span class="citation" data-cites="wang2021metagenomic">Wang et al. (<a href="#ref-wang2021metagenomic" role="doc-biblioref">2021</a>)</span>, mentioned above, used the second meta-analysis approach (“mega-analysis”). They pulled the raw data from eight <button class="glossary"><span class="def">Over time (a longitudinal study follows a group of participants over time)</span>longitudinal</button> studies of infant and mother gut microbiomes, processed all samples with a unified protocol, and conducted analyses on the pooled dataset while accounting for differences between studies. However, the success of this approach depends on how comparable the original studies are. This motivates our exploration of the similarities and differences between the various study cohorts. We want to understand how comparable these studies are, both in terms of sample size (how many samples are in each study?) and in terms of their longitudinal study design (when in the lifespan of the infants were samples taken?). While differences in study designs would not make a meta-analysis of these studies invalid, they can influence how analyses should be conducted and how results should be interpreted. Accounting for these differences can reduce the risk that conclusions primarily reflect the largest cohorts and help minimize confounding due to differences in the age ranges and developmental stages represented across studies.</p>
-<div class="reproducibility_box">
-<div class="reproducibility_box_header">
-<p>Reproducibility considerations</p>
-</div>
-<div class="inner_block">
+<details class="reproducibility expandable-box" open="">
+<summary><img src="assets/box_images/reproducibility.png" class="expandable-box-icon"> Reproducibility considerations</summary>
+<div class="expandable-box-content">
 <p>Meta-analyses are important tools for promoting scientific rigor and replication of research results because they systematically synthesize evidence across multiple studies using a consistent analytical framework. By evaluating whether findings are observed across different studies, populations, and settings, meta-analyses can provide a more robust assessment of the strength and consistency of scientific evidence than a single study can.</p>
 <p>Meta-analyses are also good types of projects to version control, as they are often computationally complex (given the challenges of combining multiple data sources), rely on transparent and consistent analysis approaches, and may involve large collaborative teams.</p>
 </div>
-</div>
+</details>
 <hr>
 <!--
 Introduction to Git and GitHub (similar to "Dashboard Basics" section in school shootings OCS)
@@ -1020,15 +1018,10 @@ Introduction to Git and GitHub (similar to "Dashboard Basics" section in school 
 <li>Version control makes collaboration easier, automating the sharing of work in-progress and providing a system to propose and accept changes.</li>
 </ul>
 <p>While several tools exist for version control, we will introduce <a href="https://git-scm.com">Git</a> and <a href="https://github.com">GitHub</a>, two of the most commonly used version control tools. Common alternatives to GitHub include <a href="https://about.gitlab.com/resources/">GitLab</a> and <a href="https://bitbucket.org/product/guides">Bitbucket</a>.</p>
-<details>
-<summary>
-More information on how reproducibility fits into the scientific process.
-</summary>
-<div class="reproducibility_box">
-<div class="reproducibility_box_header">
-<p>Reproducibility considerations</p>
-</div>
-<div class="inner_block">
+<p>More information on how reproducibility fits into the scientific process:</p>
+<details class="reproducibility expandable-box">
+<summary><img src="assets/box_images/reproducibility.png" class="expandable-box-icon"> Reproducibility considerations</summary>
+<div class="expandable-box-content">
 <p>Reproducibility is one concept that helps ensure that scientific projects and their results are valid and can be trusted by the scientific community. It can be considered as the intermediate goal between repeatability and replicability.</p>
 <p>An experiment or analysis is repeatable if the <strong>same</strong> researcher can run it a second time, with the <strong>same</strong> data and code, and get the same results.</p>
 <p>For that experiment or analysis to be reproducible, a <strong>new</strong> researcher needs to be able to run it with the <strong>same</strong> data and code and get the same result.</p>
@@ -1045,8 +1038,8 @@ More information on how reproducibility fits into the scientific process.
 <p>Note that while reproducibility is an important consideration in the scientific process, a result that is reproducible is not necessarily correct or valid. Research can be reproducibly wrong. However, version control with Git and GitHub promotes transparent code and collaborative work with code review, and therefore provides more opportunities to identify and correct mistakes.</p>
 <p>For additional recommendations about reproducible research practices, you can read <a href="https://lcolladotor.github.io/jhustatcomputing/posts/04-reproducible-research/">these course notes about reproducible research</a>.</p>
 </div>
-</div>
 </details>
+
 </section>
 <section id="why-use-version-control" class="level2">
 <h2 class="anchored" data-anchor-id="why-use-version-control">Why use version control?</h2>
@@ -1199,14 +1192,12 @@ More information on how reproducibility fits into the scientific process.
 <li>You can easily work with collaborators.</li>
 <li>You have a central location where your data (if appropriate) and code are stored for a project that can be viewed by and shared with other scientists. Each file has an associated URL, so if you would like to share a code or data file you can share the URL where the file can be viewed online, instead of emailing a file that must be downloaded to view.</li>
 </ul>
-<div class="reproducibility_box">
-<div class="reproducibility_box_header">
-<p>Reproducibility considerations</p>
-</div>
-<div class="inner_block">
+<details class="reproducibility expandable-box" open="">
+<summary><img src="assets/box_images/reproducibility.png" class="expandable-box-icon"> Reproducibility considerations</summary>
+<div class="expandable-box-content">
 <p>A scientific paper is more reproducible if the data (or instructions to access the data) and code are publicly available, because other researchers can directly inspect and reproduce the analysis. While some papers have data and code “available upon request”, hosting code (and data if appropriate) on GitHub makes it easier to share these files without requiring additional time and effort from the authors to respond to emails. This aligns with the open science movement, which aims to make research, data, and scientific software more transparent and accessible. Keeping project files in a GitHub repository also helps adhere to <a href="https://www.gofair.foundation/fair-principles">FAIR principles</a>, which suggest that digital resources should be findable, accessible, interoperable, and reusable.</p>
 </div>
-</div>
+</details>
 </section>
 <section id="creating-new-repositories" class="level3">
 <h3 class="anchored" data-anchor-id="creating-new-repositories">Creating new repositories</h3>
@@ -1556,6 +1547,21 @@ If you are unable to install GitHub Desktop or would prefer not to install GitHu
 </div>
 </div>
 </div>
+<details class="troubleshooting expandable-box">
+<summary><img src="assets/box_images/wrench.png" class="expandable-box-icon"> Troubleshooting</summary>
+<div class="expandable-box-content">
+<p>Configuring Git and GitHub can often be tricky. GitHub Desktop typically makes this easier, but if you can’t use GitHub Desktop and are having trouble with the command line, check out these additional resources:</p>
+<ul>
+<li><p>If you are using R, the <a href="https://cran.r-project.org/web/packages/usethis/index.html"><code>usethis</code></a> package provides several helpful functions, including ones to configure Git and GitHub. These functions should be run in the console in RStudio or Positron.</p>
+<ul>
+<li>The <code>usethis::use_git_config()</code> function with arguments <code>user.name</code> and <code>user.email</code> will tell Git the name and email to associate with your commits.</li>
+<li>The <code>usethis::create_github_token()</code> function will take you to GitHub to generate a Personal Access Token (PAT).</li>
+<li>The <code>gitcreds::gitcreds_set()</code> function will prompt you to paste your PAT and will set up your credentials so you can push to and pull from GitHub (the <code>gitcreds</code> package is installed when you install the <code>usethis</code> package).</li>
+</ul></li>
+<li><p>Additional <a href="https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github#authenticating-with-the-command-line">documentation</a> for authenticating your GitHub account using the command line.</p></li>
+</ul>
+</div>
+</details>
 </section>
 <section id="creating-a-local-clone-of-your-github-repository" class="level3">
 <h3 class="anchored" data-anchor-id="creating-a-local-clone-of-your-github-repository">Creating a local clone of your GitHub repository</h3>
@@ -1742,6 +1748,12 @@ If you are using RStudio, you can also track the additional files that have been
 </div>
 </div>
 <p>For more tips on writing commit messages, check out <a href="https://cbea.ms/git-commit/">this article</a>.</p>
+<details class="troubleshooting expandable-box">
+<summary><img src="assets/box_images/wrench.png" class="expandable-box-icon"> Troubleshooting</summary>
+<div class="expandable-box-content">
+<p>If you have made a commit message that you would like to amend (perhaps you have a typo that you’d like to fix, or maybe you realize that you described something incorrectly), see <a href="https://www.opencasestudies.org/ocs-bio-version-control/#amending-commit-messages">this troubleshooting section</a>.</p>
+</div>
+</details>
 </section>
 <section id="pulling-updates-from-github" class="level4">
 <h4 class="anchored" data-anchor-id="pulling-updates-from-github">Pulling updates from GitHub</h4>
@@ -1775,6 +1787,12 @@ If you are using RStudio, you can also track the additional files that have been
 </div>
 </div>
 </div>
+<details class="troubleshooting expandable-box">
+<summary><img src="assets/box_images/wrench.png" class="expandable-box-icon"> Troubleshooting</summary>
+<div class="expandable-box-content">
+<p>If you have local changes that are not yet committed, and you try to pull changes from GitHub that overwrite the local changes, you will get an error that says “Your local changes to the following files would be overwritten by merge…”. Your two options here are to commit the uncommitted changes, or to <a href="https://git-scm.com/docs/git-stash">stash</a> them. When you stash changes, you temporarily remove them from your working directory, but Git saves them for you so you can reapply them later with the <a href="https://git-scm.com/docs/git-stash#Documentation/git-stash.txt-pop--index-q--quietstash">git stash pop</a> action (in this scenario, you could reapply them after pulling).</p>
+</div>
+</details>
 </section>
 </section>
 <section id="what-youve-done" class="level3">
@@ -1839,18 +1857,25 @@ If you are using RStudio, you can also track the additional files that have been
 <p>Clicking this will bring you to the new GitHub repo that you just made for this project!</p>
 </div>
 <div id="tabset-12-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-12-2-tab">
-<p>Open the command line, navigate to the folder <code>infant_gut_analysis</code> (wherever you saved it on your computer), and enter the following:</p>
+<ul class="task-list">
+<li><label><input type="checkbox">Open the command line, navigate to the folder <code>infant_gut_analysis</code> (wherever you saved it on your computer), and enter the following:</label></li>
+</ul>
 <div class="shell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb24"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> init <span class="at">-b</span> main</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>This command tells Git to create a Git repository in the current folder. Don’t worry about understanding the <code>-b main</code> part of the command for now, we will discuss it in a later section about branches.</p>
 <p>If you look into your folder you will not see any changes. However, this command creates a hidden <code>.git</code> folder within the current folder, which contains the files that are needed to start tracking this folder with Git.</p>
 <p>Now we will stage and commit files.</p>
-<p>First, check which files are currently untracked or modified with <code>git status</code>.</p>
+<ul class="task-list">
+<li><label><input type="checkbox">First, check which files are currently untracked or modified with <code>git status</code>.</label></li>
+</ul>
 <div class="shell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb25"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> status</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>When you run <code>git status</code>, look for files listed under “Untracked files” (new files not yet tracked) or “Changes not staged for commit” (modified files that have not yet been added). You can then choose which files to stage. In this repo, because the data is small and publicly available, we will stage and commit the data folders. If this is not the case for your data, you should avoid tracking the data folders and files with version control. Note that when you stage a folder (like <code>raw_data</code>), you stage all files within it.</p>
+<ul class="task-list">
+<li><label><input type="checkbox">Stage and commit the relevant files with the following commands:</label></li>
+</ul>
 <div class="shell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb26"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> add README.md 01_pull_study_data.R 02_wrangle_data.R <span class="dt">\</span></span>
 <span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a>  processed_data raw_data </span>
@@ -1865,17 +1890,27 @@ You may see examples in other Git tutorials using <code>git add .</code>, which 
 </details>
 <p>Next, you will need to create an empty repository on GitHub.</p>
 <ul class="task-list">
-<li><label><input type="checkbox">Go to <a href="github.com/new">github.com/new</a> and create a new repository called <code>infant_gut_analysis</code>. Review <a href="https://www.opencasestudies.org/ocs-bio-version-control/#creating-a-new-github-repository">these steps</a> if needed, but importantly, this time <strong>do not check “Initialize with README”, do not add a <code>.gitignore</code> file, and do not add a license</strong>, this should be a fully empty repository. Copy the URL of this repository.</label></li>
+<li><label><input type="checkbox">Go to <a href="github.com/new">github.com/new</a> and create a new repository called <code>infant_gut_analysis</code>. Review <a href="https://www.opencasestudies.org/ocs-bio-version-control/#creating-a-new-github-repository">these steps</a> if needed, but importantly, this time <strong>do not check “Initialize with README”, do not add a <code>.gitignore</code> file, and do not add a license</strong>, this should be a fully empty repository.</label></li>
+<li><label><input type="checkbox">Copy the URL of this repository.</label></li>
+<li><label><input type="checkbox">Return to the command line and enter (replacing the URL below with the URL that you just copied):</label></li>
 </ul>
-<p>Now, return to the command line and enter (replacing the URL below with the URL that you just copied):</p>
 <div class="shell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb27"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> remote add origin https://github.com/your_username/infant_gut_analysis.git</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<p>Now, we’ll push the files that we have locally to the remote repository on GitHub. Use the following command:</p>
+<ul class="task-list">
+<li><label><input type="checkbox">Push the files that we have locally to the remote repository on GitHub. Use the following command:</label></li>
+</ul>
 <div class="shell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb28"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> push <span class="at">-u</span> origin main</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>Since this is the first time pushing to the remote repository, we need the <code>-u</code> flag to tell Git to remember where to send our changes. The argument <code>origin</code> refers to the remote GitHub repository (that we set in the previous command), and <code>main</code> refers to the default version of the repository.</p>
+<details class="troubleshooting expandable-box">
+<summary><img src="assets/box_images/wrench.png" class="expandable-box-icon"> Troubleshooting</summary>
+<div class="expandable-box-content">
+<p>If the GitHub version of your repository is not fully empty, when you try to <code>git push</code>, this action will be rejected with an error message. The easiest solution here is to simply delete your GitHub repository and make a new one with the same name that is completely empty.</p>
+<p>Another solution is to first pull with the command <code>git pull origin main --allow-unrelated-histories --no-rebase</code>, address any merge conflicts (see <a href="https://www.opencasestudies.org/ocs-bio-version-control/#resolving-merge-conflicts">here</a> for how to fix merge conflicts), make a merge commit, and then try <code>git push -u origin main</code> again.</p>
+</div>
+</details>
 <p>We would like to include a <code>.gitignore</code> file and license for this project. The easiest way to do this will be on GitHub, using existing templates. While the <code>.gitignore</code> template that we will use lists many files that won’t actually be included in your project, there is no harm in including additional files in a <code>.gitignore</code> file that don’t exist in the repository.</p>
 <ul class="task-list">
 <li><label><input type="checkbox">Open the GitHub repo page for <code>infant_gut_analysis</code>.</label></li>
@@ -2082,28 +2117,44 @@ A newer Git command to use with branches: <code>git switch</code>
 </div>
 </div>
 </div>
+<details class="troubleshooting expandable-box">
+<summary><img src="assets/box_images/wrench.png" class="expandable-box-icon"> Troubleshooting</summary>
+<div class="expandable-box-content">
+<p>If you would like to move from one branch to another but are not yet ready to commit the work on your current branch, see <a href="https://www.opencasestudies.org/ocs-bio-version-control/#moving-between-branches">this troubleshooting section</a> for how to do that.</p>
+</div>
+</details>
 </section>
 </section>
 <section id="tips-for-git-and-github" class="level2">
 <h2 class="anchored" data-anchor-id="tips-for-git-and-github">Tips for Git and GitHub</h2>
 <hr>
-<div class="reproducibility_box">
-<div class="reproducibility_box_header">
-<p>Tips</p>
-</div>
-<div class="inner_block">
 <ul>
-<li><p>Commit often. A history will not be helpful if you run an entire analysis locally and then commit everything in a single commit.</p></li>
-<li><p>If you are working on a repository with multiple contributors, make sure to pull each time you work in order to work on the most up-to-date version of the repository. If you don’t, Git will let you know and help you to do so (check out this resource about more complicated <a href="https://medium.com/@Spritan/merge-vs-rebase-vs-fast-forward-mastering-git-integration-strategies-3ba8e652d93e">merging when you forgot to pull</a>).<br>
-</p></li>
+<li>Commit often. A history will not be helpful if you run an entire analysis locally and then commit everything in a single commit.</li>
+<li>If you are working on a repository with multiple contributors, make sure to pull each time you work in order to work on the most up-to-date version of the repository. If you don’t, Git will let you know and help you to do so (check out this resource about more complicated <a href="https://medium.com/@Spritan/merge-vs-rebase-vs-fast-forward-mastering-git-integration-strategies-3ba8e652d93e">merging when you forgot to pull</a>).</li>
+</ul>
+<details class="troubleshooting expandable-box">
+<summary><img src="assets/box_images/wrench.png" class="expandable-box-icon"> Troubleshooting</summary>
+<div class="expandable-box-content">
+<p>If pulling from a shared repository introduces a merge conflict, see <a href="https://www.opencasestudies.org/ocs-bio-version-control/#resolving-merge-conflicts">this troubleshooting section</a> for instructions for resolving merge conflicts.</p>
+</div>
+</details>
+<ul>
 <li><p>Never use version control to track files with passwords or other sensitive information. If you have there are ways to remove these files and change the Git history, but this should be considered a last resort. Instead, add any files with sensitive information to your <code>.gitignore</code>.</p>
 <ul>
 <li>If passwords, access tokens, API keys, or other credentials are accidentally committed and pushed to a remote repository on GitHub (either public or private), they should be considered compromised and changed as soon as possible, and all collaborators who work with that repository should be alerted.</li>
 </ul></li>
 <li><p>Use the issues page as a searchable and collaborative to-do list for your repository.</p></li>
+<li><p>Never create one Git repository within another Git repository.</p>
+<ul>
+<li>This should be avoided because Git repositories can interact in unexpected ways when one is stored within another. Typically Git repositories won’t need to include other Git repositories, because they can include subfolders to hold different components of the project. If you really want to separately version control one project within another project, you can use <a href="https://git-scm.com/book/en/v2/Git-Tools-Submodules">Git submodules</a>, although this can be more challenging for new users of version control.</li>
+</ul></li>
 </ul>
+<details class="troubleshooting expandable-box">
+<summary><img src="assets/box_images/wrench.png" class="expandable-box-icon"> Troubleshooting</summary>
+<div class="expandable-box-content">
+<p>If you have accidentally put one Git repository inside of another Git repository, you have a few options. The easiest solution is to move the inner repository into another (non-Git) folder on your computer. If you would like to keep your file structure, with the outer folder as the Git repository and the inner folder as a normal folder within that Git repository, you will need to delete the hidden <code>.git</code> folder from the inner repository (you can do this from the command line, or from the file explorer/finder on a Windows/Mac).</p>
 </div>
-</div>
+</details>
 <p>There are a lot of great examples of scientists using Git and GitHub to make their work more reproducible, to provide a convenient platform for collaboration, and to create an accessible website for their projects. For inspiration, check out some of these repositories:</p>
 <ul>
 <li><a href="https://github.com/BenLangmead/bowtie2">Bowtie2</a>: This is a tool for aligning sequence reads. You can see that the README gives an overview of the tool, explains how to get started, and lists related publications. The <a href="https://github.com/BenLangmead/bowtie2/issues">issues</a> page keeps a running to-do list of feature requests and bug fixes, suggested by a variety of users.</li>
@@ -2119,11 +2170,9 @@ Project organization (similar to "Dashboard Basics" section in school shootings 
 <section id="scientific-project-organization" class="level1">
 <h1><strong>Scientific Project Organization</strong></h1>
 <hr>
-<div class="reproducibility_box">
-<div class="reproducibility_box_header">
-<p>Reproducibility considerations</p>
-</div>
-<div class="inner_block">
+<details class="reproducibility expandable-box" open="">
+<summary><img src="assets/box_images/reproducibility.png" class="expandable-box-icon"> Reproducibility considerations</summary>
+<div class="expandable-box-content">
 <p>Although this is not directly related to <button class="glossary"><span class="def">A tool that records changes to a project over time</span>version control</button>, there are some useful ideas to know about organizing a scientific project, that will improve <button class="glossary"><span class="def">The ability for someone else to run the same analysis on the same data and get the same results</span>reproducibility</button>. While most people have their own approaches to scientific project organization, there are a few principles that most successful organization schemes have in common. More information can be found in <a href="https://jhudatascience.org/Reproducibility_in_Cancer_Informatics/organizing-your-project.html">this reproducibility course</a>.</p>
 <ul>
 <li>file names are concise but informative</li>
@@ -2138,7 +2187,7 @@ Project organization (similar to "Dashboard Basics" section in school shootings 
 <li>scripts are numbered in the order that they should be run to generate results</li>
 </ul>
 </div>
-</div>
+</details>
 <p><span id="decision-point-file-organization"></span></p>
 <details class="decision-point expandable-box">
 <summary><img src="assets/box_images/path.png" class="expandable-box-icon"> Decision Point</summary>
@@ -2767,15 +2816,13 @@ Answer
 </div>
 </div>
 <p>Because this is a new component of the analysis, we will create a new file in the <code>infant_gut_analysis</code> folder for this code.</p>
-<div class="reproducibility_box">
-<div class="reproducibility_box_header">
-<p>Reproducibility considerations</p>
-</div>
-<div class="inner_block">
+<details class="reproducibility expandable-box" open="">
+<summary><img src="assets/box_images/reproducibility.png" class="expandable-box-icon"> Reproducibility considerations</summary>
+<div class="expandable-box-content">
 <p>There are different types of files that you can create to run R code. The most basic file is an <code>.R</code> script (the code files that we ran in the <a href="https://www.opencasestudies.org/ocs-bio-version-control/#data-import">data import</a> and <a href="https://www.opencasestudies.org/ocs-bio-version-control/#data-wrangling">data wrangling</a> sections are <code>.R</code> scripts). In an <code>.R</code> script, everything is interpreted as R code except for comments, which are preceded by <code>#</code>.</p>
 <p>Another file type is a notebook-style document, which combines text components with code components. The code is broken into pieces, which are referred to as “code chunks”. Two common types of these files are R Markdown files (<code>.Rmd</code>) and quarto files (<code>.qmd</code>). These files can be rendered, which means that all code chunks are run in order (typically in a fresh R session), and any outputs (calculations, tables, plots) are included in the resulting document. These notebook-style documents also make it easier to explain what each step of an analysis is doing, improving both readability and reproducibility by clearly linking code, output, and interpretation in a single document.</p>
 </div>
-</div>
+</details>
 <p>We will use a quarto document for this analysis. To start:</p>
 <ul class="task-list">
 <li><label><input type="checkbox">Create a new quarto document and call it <code>03_visualize_study_cohorts.qmd</code>. Make sure to give your quarto document an appropriate title.</label></li>
@@ -2846,6 +2893,12 @@ The <code>here()</code> function creates file paths that always start from the m
 </div>
 </div>
 <p>Now that you have created a new file and loaded packages and data, this is a good time to stage this new file and <button class="glossary"><span class="def">A snapshot of all files in a repository at a moment in time</span>commit</button> your work.</p>
+<details class="troubleshooting expandable-box">
+<summary><img src="assets/box_images/wrench.png" class="expandable-box-icon"> Troubleshooting</summary>
+<div class="expandable-box-content">
+<p>If you’ve been making local changes, and when you go to stage and commit you realize that you’re working on the wrong branch (for example, <code>main</code> instead of <code>study_comparison</code>), follow the instructions <a href="https://www.opencasestudies.org/ocs-bio-version-control/#moving-work-between-branches">in this troubleshooting section</a> to move your work over to your desired branch.</p>
+</div>
+</details>
 <div class="tabset-margin-container"></div><div class="panel-tabset">
 <ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-19-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-19-1" role="tab" aria-controls="tabset-19-1" aria-selected="true" href="">GitHub Desktop</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-19-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-19-2" role="tab" aria-controls="tabset-19-2" aria-selected="false" href="">Command line</a></li></ul>
 <div class="tab-content">
@@ -3340,6 +3393,12 @@ While we use histograms to compare the sampling time points, you could also try 
 </div>
 </div>
 </div>
+<details class="troubleshooting expandable-box">
+<summary><img src="assets/box_images/wrench.png" class="expandable-box-icon"> Troubleshooting</summary>
+<div class="expandable-box-content">
+<p>If you realize that you have staged and committed a file that you actually don’t want to track (maybe you committed a figure that you aren’t planning to use), follow the instructions <a href="https://www.opencasestudies.org/ocs-bio-version-control/#removing-files-from-version-control">in this troubleshooting section</a> to remove files from version control (or the instructions in <a href="https://www.opencasestudies.org/ocs-bio-version-control/#removing-large-files-from-version-control">this section</a> if you need to remove large files from version control).</p>
+</div>
+</details>
 <p>Great job! You have now made plots to compare the study designs of the studies within the meta-analysis, and made several commits with informative messages that track the history of this analysis.</p>
 <hr>
 </section>
@@ -3521,11 +3580,9 @@ Answer
 <li>If you scroll down, you’ll see a list of commits that make up this pull request along with the commit messages, and a view of each of the files changed with details of what was changed.</li>
 <li>On the right panel next to the title you’ll see an option for reviewers. If other users have access to this repository, then you can add them as a reviewer. Depending on how they have configured their notification preferences, they may get an email notification that you’ve requested a review from them. It is good practice for you to also reach out to them and send them the link to your pull request to review!</li>
 </ul>
-<div class="reproducibility_box">
-<div class="reproducibility_box_header">
-<p>Reproducibility considerations</p>
-</div>
-<div class="inner_block">
+<details class="reproducibility expandable-box" open="">
+<summary><img src="assets/box_images/reproducibility.png" class="expandable-box-icon"> Reproducibility considerations</summary>
+<div class="expandable-box-content">
 <p>Components of a good pull request include:</p>
 <ul>
 <li>A concise but descriptive title.</li>
@@ -3538,7 +3595,7 @@ Answer
 </ul>
 <p>For additional suggestions on making good pull requests, you can read more in <a href="https://jhudatascience.org/Adv_Reproducibility_in_Cancer_Informatics/engaging-in-code-review---as-an-author.html">this reproducibility course</a>. Also see <a href="https://github.com/AlexsLemonade/OpenPBTA-analysis/pull/741">this real-world example of a pull request</a> with these components, followed by back-and-forth between the author and reviewer to iterate on the proposed changes to the analysis.</p>
 </div>
-</div>
+</details>
 <p>Navigate to your pull request page and do the following:</p>
 <ul class="task-list">
 <li><label><input type="checkbox">Add a title for your pull request.</label></li>
@@ -3714,6 +3771,13 @@ git push</code></pre>
 <h2 class="anchored" data-anchor-id="additional-notes-on-pull-requests">Additional notes on pull requests</h2>
 <hr>
 <p>While your pull request is open, any additional changes that you commit and push to this branch will be automatically added to the pull request.</p>
+<details class="troubleshooting expandable-box">
+<summary><img src="assets/box_images/wrench.png" class="expandable-box-icon"> Troubleshooting</summary>
+<div class="expandable-box-content">
+<p>This means that if you realize you have additional content to add to a pull request after you have created it, you can simply stage, commit, and push those changes, and they will be added to the pull request.</p>
+<p>If you merge a pull request and then realize you have additional related changes to make, you can simply make a new pull request (and link to the original pull request in the new pull request by typing “#” followed by the number of the original pull request).</p>
+</div>
+</details>
 <p><span id="decision-point-when-pr"></span></p>
 <details class="decision-point expandable-box" open="">
 <summary><img src="assets/box_images/path.png" class="expandable-box-icon"> Decision Point</summary>
@@ -3723,6 +3787,12 @@ git push</code></pre>
 </div>
 </details>
 <p>Separating different parts of a project into multiple branches and pull requests is a good way to stay organized for complex projects that have multiple components in development at the same time. Using multiple branches and focused pull requests, each including a set of related commits, can make it easier to review the pull requests and to identify when and why changes were introduced to a project. Changes to files that depend on each other but relate to different issues can be addressed in a series of “stacked” pull requests (check out <a href="https://docs.github.com/en/pull-requests/how-tos/stacked-pull-requests">GitHub’s documentation about stacked pull requests</a> for more information).</p>
+<details class="troubleshooting expandable-box">
+<summary><img src="assets/box_images/wrench.png" class="expandable-box-icon"> Troubleshooting</summary>
+<div class="expandable-box-content">
+<p>If you are working on a branch to make a new pull request and you would like to integrate recent changes to <code>main</code> into your current branch (maybe you’ve recently merged a different pull request into <code>main</code>), follow the instructions in <a href="https://www.opencasestudies.org/ocs-bio-version-control/#integrating-updates-into-branch">this troubleshooting section</a>.</p>
+</div>
+</details>
 <hr>
 </section>
 </section>
@@ -4422,7 +4492,7 @@ I’ve created a merge conflict. What is this? How do I fix it?
 <h3 class="anchored" data-anchor-id="moving-work-between-branches">Moving Work Between Branches</h3>
 <details>
 <summary>
-I’ve accidentally been working in the <code>main</code> branch, but I actually want my work to all go into a new branch. How do I switch branches and move this work with me?
+I’ve accidentally been working in one branch (for example, the <code>main</code> branch), but I actually want my work to all go into a new branch. How do I switch branches and move this work with me?
 </summary>
 <p>Luckily, this is an easy problem to resolve!</p>
 <div class="tabset-margin-container"></div><div class="panel-tabset">
@@ -4431,8 +4501,16 @@ I’ve accidentally been working in the <code>main</code> branch, but I actually
 <div id="tabset-30-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-30-1-tab">
 <p>If you have made changes locally but <strong>haven’t yet committed</strong>, you can do the following:</p>
 <p>Open GitHub Desktop, and create a new branch. If you have changes in <code>main</code> that haven’t been committed, GitHub Desktop will open a pop-up to ask you if you’d like to leave your changes on <code>main</code> or bring your changes to the new branch. Choose to bring the changes to the new branch.</p>
-<p>If you have made changes locally and <strong>have committed</strong>, you can follow the steps above and then additionally do the following:</p>
+<p>If you have made changes locally and <strong>have committed</strong>, you can follow the steps above to move changes to a new branch, and then additionally do the following:</p>
 <p>Switch back to the <code>main</code> branch, and click on “History” in the upper left panel. Then, right-click on the commit that you would like to return to in your main branch and choose “Reset to Commit…” from the right-click menu.</p>
+<div class="disclaimer_box">
+<div class="disclaimer_box_header">
+<p>Warning</p>
+</div>
+<div class="inner_block">
+<p>Before you reset <code>main</code>, make sure that all of your work in progress has been moved over to the new branch and either committed or stashed there (see <a href="https://www.opencasestudies.org/ocs-bio-version-control/#moving-between-branches">this section</a> to read about stashing changes). Any changes that you have not committed or stashed on the new branch will be lost when you reset <code>main</code> to a previous commit.</p>
+</div>
+</div>
 </div>
 <div id="tabset-30-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-30-2-tab">
 <p>If you have made changes locally but haven’t yet committed, you can do the following:</p>
@@ -4444,7 +4522,14 @@ I’ve accidentally been working in the <code>main</code> branch, but I actually
 <div class="shell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb102"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb102-1"><a href="#cb102-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> reset <span class="at">--hard</span> origin/main</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<p>However, make sure that you only <code>git reset --hard</code> after you’ve created the new branch and moved your commits, otherwise you risk losing your updated work.</p>
+<div class="disclaimer_box">
+<div class="disclaimer_box_header">
+<p>Warning</p>
+</div>
+<div class="inner_block">
+<p>Before you reset <code>main</code>, make sure that all of your work in progress has been moved over to the new branch and either committed or stashed there (see <a href="https://www.opencasestudies.org/ocs-bio-version-control/#moving-between-branches">this section</a> to read about stashing changes). Any changes that you have not committed or stashed on the new branch will be lost when you reset <code>main</code> to a previous commit.</p>
+</div>
+</div>
 <p>Alternately, if you have only edited a few files, you could just run <code>git restore --hard</code> for those files. This reverts the files to their previous versions, instead of reverting the full branch. If you have edited files called <code>file1.txt</code> and <code>file2.txt</code> and want to revert them to the versions saved in main, you could do the following:</p>
 <div class="shell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb103"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb103-1"><a href="#cb103-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> fetch origin</span>
@@ -4736,7 +4821,8 @@ I’ve created a problem with my local repository that I just can’t solve. Can
 <li><p>AI may respond differently to the same repeated prompt. Be sure to document what you can for the sake of reproducibility.</p></li>
 <li><p>Recognize that you may need to iteratively improve your prompt to reach the desired output.</p></li>
 </ul>
-</div></div><hr>
+</div></div><p>If you come across a problem or challenge area while working with Git or GitHub, either in this case study or during independent work, and you think it should be included in this troubleshooting section, please submit an issue to describe the problem <a href="https://github.com/opencasestudies/ocs-bio-version-control/issues">here</a>. Click on the “New issue” button, and choose “Troubleshooting issue”.</p>
+<hr>
 </section>
 </section>
 <section id="continued-learning" class="level1">
@@ -4922,6 +5008,8 @@ Use this section to provide any additional information or resources on the topic
 <li><a href="https://desktop.github.com/download/">Download GitHub Desktop</a>: site to download GitHub Desktop</li>
 <li><a href="https://happygitwithr.com">happy git with R</a>: online book that covers most relevant topics for using Git and GitHub with R</li>
 <li><a href="https://rfortherestofus.com/2021/02/how-to-use-git-github-with-r">How to Use Git/GitHub with R</a>: blog post about getting Git and GitHub set up and working with RStudio. This uses the built-in Git graphical user interface (GUI) in RStudio instead of GitHub Desktop</li>
+<li><a href="https://cran.r-project.org/web/packages/usethis/index.html"><code>usethis</code> R package</a>: R package that includes functions to configure Git and GitHub</li>
+<li><a href="https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github#authenticating-with-the-command-line">Authenticating Git</a>: documentation for authenticating a GitHub account from the command line</li>
 <li><a href="https://carpentries.org">Carpentries</a>:
 <ul>
 <li><a href="https://carpentries.github.io/workshop-template/install_instructions/">Install Git</a>: instructions on installing Git (and other types of software)</li>
@@ -4937,6 +5025,7 @@ Use this section to provide any additional information or resources on the topic
 <li><a href="https://docs.github.com/en/pull-requests/how-tos/stacked-pull-requests">Stacked pull requests</a>: GitHub documentation about stacked pull requests</li>
 <li><a href="https://docs.github.com/en/repositories/working-with-files/managing-large-files/configuring-git-large-file-storage">Git Large File Storage</a>: GitHub documentation on Git Large File Storage</li>
 <li><a href="https://git-scm.com/docs/git-stash">Git Stash</a>: Git documentation on stashing changes</li>
+<li><a href="https://git-scm.com/book/en/v2/Git-Tools-Submodules">Git Submodules</a>: Git documentation of submodules</li>
 <li><a href="https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/inviting-collaborators-to-a-personal-repository">Inviting collaborators to a personal repository</a>: GitHub documentation on adding collaborators to repositories</li>
 <li><a href="https://docs.github.com/en/issues/tracking-your-work-with-issues/learning-about-issues/about-issues">GitHub issues</a>: GitHub documentation on using issues</li>
 <li><a href="https://jhudatascience.org/Reproducibility_in_Cancer_Informatics/">Intro to reproducibility in cancer informatics</a>: short course on reproducibility for scientific projects, includes Git and GitHub in chapter 4 and provides other resources on reproducibility</li>
@@ -5125,14 +5214,12 @@ Wang, Shaopu, Shuqin Zeng, Muireann Egan, Paul Cherry, Conall Strain, Emilene Mo
 <section id="session-info" class="level2">
 <h2 class="anchored" data-anchor-id="session-info"><strong>Session info</strong></h2>
 <hr>
-<div class="reproducibility_box">
-<div class="reproducibility_box_header">
-<p>Reproducibility considerations</p>
-</div>
-<div class="inner_block">
+<details class="reproducibility expandable-box" open="">
+<summary><img src="assets/box_images/reproducibility.png" class="expandable-box-icon"> Reproducibility considerations</summary>
+<div class="expandable-box-content">
 <p>While using version control to track the data and code that produce a given output improves the reproducibility of a project, two people can be working from the same GitHub repository and get different results when they run an identical script. This can happen if they have different versions of the software they are using (for example, different versions of the same R package). To learn more about standardizing the versions of tools to use in an analysis, you can work through this <a href="https://www.opencasestudies.org/ocs-bio-containers/">open case study</a> about containers. However, a good first step is to print the versions of software that you are using for a project. We do that here, using the R function <code>sessioninfo::session_info()</code> which provides detailed information about where R packages were installed from (including R packages hosted on GitHub).</p>
 </div>
-</div>
+</details>
 <div class="rcode">
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb118"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb118-1"><a href="#cb118-1" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(<span class="at">width =</span> <span class="dv">120</span>)</span>
@@ -5148,7 +5235,7 @@ Wang, Shaopu, Shuqin Zeng, Muireann Egan, Paul Cherry, Conall Strain, Emilene Mo
  collate  en_US.UTF-8
  ctype    en_US.UTF-8
  tz       Etc/UTC
- date     2026-12-10
+ date     2026-12-21
  pandoc   3.1.1 @ /usr/local/bin/ (via rmarkdown)
 
 ─ Packages ───────────────────────────────────────────────────────────────────────────────────────────────────────────
