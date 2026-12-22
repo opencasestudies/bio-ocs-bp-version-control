@@ -155,7 +155,7 @@ In the [introduction to Git and GitHub section](https://www.opencasestudies.org/
 
 Installing R, either RStudio or Positron, and either GitHub Desktop or Git, will require ~3-4 GB of available storage. 
 
-It will also be helpful to be have the following skills:
+It will also be helpful to have the following skills:
 
 - basic R skills (many introductory courses can be found online, including [this one](https://hutchdatascience.org/Intro_to_R/))
 - familiarity with `dplyr` and `ggplot2`, or willingness to learn (these [`dplyr`](https://rstudio.github.io/cheatsheets/data-transformation.pdf) and [`ggplot2`](https://rstudio.github.io/cheatsheets/data-visualization.pdf) cheatsheets may be helpful, as well as the original [open case studies](https://www.opencasestudies.org/search.html))
